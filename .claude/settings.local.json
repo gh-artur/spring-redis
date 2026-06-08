@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(New-Item -ItemType Directory -Force -Path \"C:\\\\git\\\\spring-redis\\\\src\\\\main\\\\java\\\\com\\\\demo\\\\springredis\\\\config\")",
+      "PowerShell(New-Item -ItemType Directory -Force -Path \"C:\\\\git\\\\spring-redis\\\\src\\\\main\\\\java\\\\com\\\\demo\\\\springredis\\\\controller\")",
+      "PowerShell(New-Item -ItemType Directory -Force -Path \"C:\\\\git\\\\spring-redis\\\\src\\\\main\\\\java\\\\com\\\\demo\\\\springredis\\\\model\")",
+      "PowerShell(New-Item -ItemType Directory -Force -Path \"C:\\\\git\\\\spring-redis\\\\src\\\\main\\\\java\\\\com\\\\demo\\\\springredis\\\\repository\")",
+      "PowerShell(New-Item -ItemType Directory -Force -Path \"C:\\\\git\\\\spring-redis\\\\src\\\\main\\\\java\\\\com\\\\demo\\\\springredis\\\\service\")",
+      "PowerShell(New-Item -ItemType Directory -Force -Path \"C:\\\\git\\\\spring-redis\\\\src\\\\main\\\\resources\")",
+      "PowerShell(New-Item -ItemType Directory -Force -Path \"C:\\\\git\\\\spring-redis\\\\src\\\\test\\\\java\\\\com\\\\demo\\\\springredis\")"
+    ]
+  }
+}
