@@ -48,7 +48,7 @@ public class PedidoController {
     @GetMapping("/stream")
     public List<Map<String, String>> listarStream() {
         List<MapRecord<String, String, String>> records =
-            redisTemplate.opsForStream().range(streamKey, Range.unbounded());
+            redisTemplate.<String, String>opsForStream().range(streamKey, Range.unbounded());
 
         if (records == null) return List.of();
 
@@ -69,7 +69,7 @@ public class PedidoController {
     public Map<String, Object> listarPendentes() {
         try {
             PendingMessagesSummary summary =
-                redisTemplate.opsForStream().pending(streamKey, group);
+                redisTemplate.<String, String>opsForStream().pending(streamKey, group);
             return Map.of(
                 "totalPendentes",  summary.getTotalPendingMessages(),
                 "porConsumidor",   summary.getPendingMessagesPerConsumer()
@@ -82,10 +82,10 @@ public class PedidoController {
     // Resumo do estado atual do stream
     @GetMapping("/info")
     public Map<String, Object> info() {
-        long total = redisTemplate.opsForStream().size(streamKey);
+        long total = redisTemplate.<String, String>opsForStream().size(streamKey);
         long pendentes = 0;
         try {
-            pendentes = redisTemplate.opsForStream()
+            pendentes = redisTemplate.<String, String>opsForStream()
                 .pending(streamKey, group)
                 .getTotalPendingMessages();
         } catch (Exception ignored) {}
